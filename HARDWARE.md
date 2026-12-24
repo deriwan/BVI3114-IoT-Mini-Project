@@ -67,14 +67,10 @@ The diagram represents logical signal connections, not physical pin order. The c
 
 Avoid claiming a calibrated accuracy, measured power consumption or uninterrupted seven-day operation before completing the relevant tests. Photograph the actual assembled system and record any changes to the board, connections, supply or housing.
 
-## 6. Hardware photographs — pending
+## 6. Hardware photographs
 
-The project submission requires at least five high-quality photographs of the actual hardware. Capture:
+Five original photographs of the actual prototype are available in the [hardware photo gallery](hardware-photos/README.md). They show the powered system, ESP32 pin labels, DHT11 breakout, alternate ESP32 view and complete wiring assembly.
 
-1. Complete assembled system.
-2. ESP32 board and pin labels.
-3. DHT11 module and pin labels.
-4. Close-up of all three sensor connections.
-5. Powered system in its operating environment.
+The photos show a three-pin breakout module labelled VCC, DATA and GND, direct jumper-wire connections, and USB power while the ESP32 and sensor LEDs are illuminated. No breadboard is visible in these photos. The module's exact pull-up arrangement and individual cable-to-pin mapping cannot be completely confirmed from the photos; the logical mapping follows Lab 3 and the firmware. Power indication alone does not confirm data transmission or accuracy; see [TESTING.md](TESTING.md).
 
-Add the original photos and captions when available. No stock or generated photos are used as evidence of the actual prototype.
+No stock or generated hardware photographs have been used.
