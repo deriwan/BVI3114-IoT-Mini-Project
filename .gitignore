@@ -1,0 +1,11 @@
+# Local credentials and build files
+.env
+.env.*
+secrets.h
+Secrets.h
+config.local.h
+*.bin
+*.elf
+*.map
+*.hex
+build/
