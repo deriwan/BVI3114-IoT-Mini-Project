@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc">
+  <title id="title">ESP32 to DHT11 circuit diagram</title>
+  <desc id="desc">ESP32 3V3 connects to DHT11 VCC, GPIO16 connects to DATA, and GND connects to GND. Pin labels are logical connections rather than physical pin order.</desc>
+  <rect width="960" height="450" rx="16" fill="#f9fafb"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="54" font-size="28" font-weight="700" fill="#1f2937">ESP32 – DHT11 circuit diagram</text>
+    <text x="48" y="83" font-size="15" fill="#475569">BVI 3114 mini project · Logical pin connections</text>
+    <rect x="48" y="121" width="300" height="250" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+    <rect x="612" y="121" width="300" height="250" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+    <text x="70" y="156" font-size="21" font-weight="700" fill="#1e3a8a">ESP32 Dev Module</text>
+    <text x="634" y="156" font-size="21" font-weight="700" fill="#065f46">DHT11 sensor</text>
+    <text x="70" y="177" font-size="13" fill="#475569">Microcontroller</text>
+    <text x="634" y="177" font-size="13" fill="#475569">Temperature and humidity</text>
+    <g font-size="18" font-weight="700" fill="#1f2937">
+      <text x="326" y="219" text-anchor="end">3V3</text>
+      <text x="326" y="279" text-anchor="end">GPIO16</text>
+      <text x="326" y="339" text-anchor="end">GND</text>
+      <text x="634" y="219">VCC</text>
+      <text x="634" y="279">DATA</text>
+      <text x="634" y="339">GND</text>
+    </g>
+    <g stroke-linecap="round" stroke-width="4" fill="none">
+      <path d="M348 213H612" stroke="#dc2626"/>
+      <path d="M348 273H612" stroke="#2563eb"/>
+      <path d="M348 333H612" stroke="#334155"/>
+    </g>
+    <g stroke="#f9fafb" stroke-width="2">
+      <circle cx="348" cy="213" r="6" fill="#dc2626"/><circle cx="612" cy="213" r="6" fill="#dc2626"/>
+      <circle cx="348" cy="273" r="6" fill="#2563eb"/><circle cx="612" cy="273" r="6" fill="#2563eb"/>
+      <circle cx="348" cy="333" r="6" fill="#334155"/><circle cx="612" cy="333" r="6" fill="#334155"/>
+    </g>
+    <g font-size="15" font-weight="600" text-anchor="middle">
+      <text x="480" y="201" fill="#991b1b">3.3 V DC</text>
+      <text x="480" y="261" fill="#1d4ed8">Digital data</text>
+      <text x="480" y="321" fill="#334155">Common ground</text>
+    </g>
+    <text x="48" y="404" font-size="14" fill="#475569">Connection basis: Lab 3 setup and mini-project firmware. Physical pin order and pull-up arrangement depend on the module.</text>
+    <text x="48" y="426" font-size="14" fill="#475569">GPIO2 is reserved for the firmware status indicator; no external LED wiring is assumed.</text>
+  </g>
+</svg>
